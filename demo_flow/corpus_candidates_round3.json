@@ -1,0 +1,53 @@
+[
+  {
+    "id": "RBSUP20261120-021",
+    "category": "07",
+    "year": 2020,
+    "title": "公路隧道施工技术规范",
+    "urls": [
+      "https://xxgk.mot.gov.cn/jigou/glj/202006/P020240521540719369352.pdf"
+    ],
+    "landing_url": "https://xxgk.mot.gov.cn/jigou/glj/202006/P020240521540719369352.pdf",
+    "doi": "",
+    "standard_id": "JTG/T3660",
+    "min_pages": 10,
+    "visually_verified_sha256": "b93ffa77affb71db1a9a9381ce1263ef53e639197d1a3dd39d3289451fc74e2d"
+  },
+  {
+    "id": "RBSUP20261120-015",
+    "category": "07",
+    "year": 2018,
+    "title": "公路隧道设计规范 第一册 土建工程",
+    "urls": [
+      "https://xxgk.mot.gov.cn/2020/jigou/glj/202006/P020230330562744150601.pdf"
+    ],
+    "landing_url": "https://xxgk.mot.gov.cn/2020/jigou/glj/202006/P020230330562744150601.pdf",
+    "doi": "",
+    "standard_id": "JTG3370.1",
+    "min_pages": 10,
+    "visually_verified_sha256": "2c1e0b49bdcdc16e74e7ab685909e0512694a2d2962dc6a5fa380e4cc6613cd1"
+  },
+  {
+    "id": "RBSUP20261120-022",
+    "category": "03",
+    "year": 2019,
+    "title": "Comprehensive Prediction and Discriminant Model for Rockburst Intensity Based on Improved Variable Fuzzy Sets Approach",
+    "doi": "10.3390/app9153173",
+    "urls": [
+      "https://mdpi-res.com/d_attachment/applsci/applsci-09-03173/article_deploy/applsci-09-03173.pdf"
+    ]
+  },
+  {
+    "id": "RBSUP20261120-023",
+    "category": "07",
+    "year": 2024,
+    "title": "市域（郊）铁路工程施工安全技术指南 第1部分：隧道分册",
+    "standard_id": "ZJ/ZN2024-03",
+    "document_type": "省交通建设技术指南（非国家／行业标准）",
+    "rationale": "含岩爆隧道施工安全条款；作为辅助指南，不替代岩爆专项规程",
+    "urls": [
+      "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3234/site/attach/0/4043275695104128bbdb7c85f99aa0ed.pdf"
+    ],
+    "min_pages": 30
+  }
+]

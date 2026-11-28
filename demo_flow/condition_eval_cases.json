@@ -1,0 +1,18 @@
+{
+  "version": "condition-workflow-dev-v1",
+  "scope": "开发回归集，基于两条工程背景和明确边界；不是独立盲测或专家金标准",
+  "items": [
+    {"id":"C01","conditions":{"max_depth_m":1500},"first":"桑珠岭隧道","coverage":1},
+    {"id":"C02","conditions":{"max_depth_m":2080},"first":"巴玉隧道","coverage":1},
+    {"id":"C03","conditions":{"max_depth_m":2000},"first":"巴玉隧道","coverage":1},
+    {"id":"C04","conditions":{"max_depth_m":1500,"lithology":"花岗岩"},"first":"桑珠岭隧道","coverage":0.5,"unknown":"lithology"},
+    {"id":"C05","conditions":{"lithology":"花岗岩","stress_mpa":40},"coverage":0,"zero_score":true},
+    {"id":"C06","conditions":{"max_depth_m":2080,"method":"TBM"},"first":"巴玉隧道","different":"method"},
+    {"id":"C07","conditions":{"max_depth_m":1500,"method":"钻爆"},"first":"桑珠岭隧道","coverage":1},
+    {"id":"C08","conditions":{},"coverage":0,"zero_score":true},
+    {"id":"C09","question":"工程最大埋深约2 km，采用钻爆法，有哪些案例？","parsed_depth":2000,"status":"evidence_found"},
+    {"id":"C10","question":"岩爆事件埋深2000m，如何处理？","parsed_depth":null},
+    {"id":"C11","question":"当前工程如何采取支护措施？","conditions":{"lithology":"花岗岩","stress_mpa":40},"status":"clarification_required","no_gap_prefix":"当前工程岩性"},
+    {"id":"C12","question":"火星基地香蕉栽培方法","category":"01","status":"insufficient"}
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "rockburst-demo-ontology",
+  "version": "0.1.0",
+  "title": "隧道岩爆领域本体（应用模式）",
+  "status": "工程原型，待领域专家复核；不是已认证标准本体",
+  "classes": [
+    {
+      "id": "Project",
+      "label": "隧道工程",
+      "definition": "工程整体，不等同于某区段或某次事件"
+    },
+    {
+      "id": "TunnelSection",
+      "label": "隧道区段",
+      "definition": "具备里程或明确范围的施工区段"
+    },
+    {
+      "id": "RockburstEvent",
+      "label": "岩爆事件",
+      "definition": "独立事件，日期与位置未知时不补造"
+    },
+    {
+      "id": "Lithology",
+      "label": "岩性",
+      "definition": "保留原文岩性描述"
+    },
+    {
+      "id": "DepthObservation",
+      "label": "埋深记录",
+      "definition": "区分工程最大埋深、施工区段埋深与事件埋深"
+    },
+    {
+      "id": "StressObservation",
+      "label": "应力记录",
+      "definition": "保留分量、测点和测量背景"
+    },
+    {
+      "id": "ConstructionMethod",
+      "label": "施工方法",
+      "definition": "方法及使用范围"
+    },
+    {
+      "id": "MonitoringIndicator",
+      "label": "监测指标",
+      "definition": "指标定义、数值、单位和时段"
+    },
+    {
+      "id": "ControlMeasure",
+      "label": "防治措施",
+      "definition": "区分设计措施、已实施措施及适用阶段"
+    },
+    {
+      "id": "OutcomeObservation",
+      "label": "效果记录",
+      "definition": "必须注明现场观测、模拟或预期作用"
+    },
+    {
+      "id": "RockburstCriterion",
+      "label": "岩爆判据",
+      "definition": "来源、分级口径及适用范围"
+    },
+    {
+      "id": "SourceDocument",
+      "label": "来源文献",
+      "definition": "文献身份及内容版本"
+    },
+    {
+      "id": "EvidenceFragment",
+      "label": "证据片段",
+      "definition": "原文、物理页码与文本指纹"
+    }
+  ],
+  "relations": [
+    {
+      "id": "hasLithology",
+      "label": "具有岩性",
+      "domain": "Project",
+      "range": "Lithology"
+    },
+    {
+      "id": "hasDepth",
+      "label": "具有埋深记录",
+      "domain": "Project",
+      "range": "DepthObservation"
+    },
+    {
+      "id": "hasStress",
+      "label": "具有应力记录",
+      "domain": "Project",
+      "range": "StressObservation"
+    },
+    {
+      "id": "usesMethod",
+      "label": "采用施工方法",
+      "domain": "Project",
+      "range": "ConstructionMethod"
+    },
+    {
+      "id": "hasSection",
+      "label": "包含区段",
+      "domain": "Project",
+      "range": "TunnelSection"
+    },
+    {
+      "id": "hasEvent",
+      "label": "记录岩爆事件",
+      "domain": "Project",
+      "range": "RockburstEvent"
+    },
+    {
+      "id": "monitoredBy",
+      "label": "涉及监测指标",
+      "domain": "RockburstEvent",
+      "range": "MonitoringIndicator"
+    },
+    {
+      "id": "usesMeasure",
+      "label": "记录防治措施",
+      "domain": "TunnelSection",
+      "range": "ControlMeasure"
+    },
+    {
+      "id": "hasOutcome",
+      "label": "报告效果",
+      "domain": "ControlMeasure",
+      "range": "OutcomeObservation"
+    },
+    {
+      "id": "assessedBy",
+      "label": "依据判据评价",
+      "domain": "RockburstEvent",
+      "range": "RockburstCriterion"
+    },
+    {
+      "id": "reportedIn",
+      "label": "记载于",
+      "domain": "Project",
+      "range": "SourceDocument"
+    },
+    {
+      "id": "supportedBy",
+      "label": "绑定证据",
+      "domain": "SourceDocument",
+      "range": "EvidenceFragment"
+    }
+  ],
+  "enums": {
+    "polarity": [
+      "positive",
+      "negative",
+      "uncertain"
+    ],
+    "certainty": [
+      "asserted_in_source",
+      "possible",
+      "hypothetical"
+    ],
+    "review_status": [
+      "pending",
+      "accepted",
+      "rejected"
+    ],
+    "depth_kind": [
+      "project_max",
+      "construction_section",
+      "event_depth"
+    ],
+    "stress_component": [
+      "vertical",
+      "max_principal",
+      "unknown"
+    ],
+    "effect_kind": [
+      "field_observed",
+      "simulation",
+      "expected"
+    ]
+  },
+  "principles": [
+    "事实必须携带工程或区段范围、极性、确定性和原文证据",
+    "未报道字段保留为空，缺失不等于否定",
+    "数值不能脱离测量类型、单位和工程范围归一",
+    "同词共现不能自动变成因果或有效关系",
+    "形式合法与原文支持检查，不等于专业语义正确"
+  ],
+  "questions": [
+    "哪个工程采用了何种施工方法，来源和适用范围是什么？",
+    "工程最大埋深和施工区段埋深能否明确区分？",
+    "应力记录是垂直分量还是最大主应力？",
+    "措施效果是现场观测、模拟结果还是预期作用？"
+  ]
+}

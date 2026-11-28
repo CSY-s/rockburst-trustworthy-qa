@@ -1,0 +1,12 @@
+{
+  "date":"2026-11-20",
+  "goal":"优先补齐有工程条件、措施、观察时段和效果对照的全文，不以摘要替代效果证据",
+  "new_fulltexts_downloaded":0,
+  "cloud_scope":"新资料不在当前5篇授权清单中，不自动外发",
+  "items":[
+    {"priority":1,"title":"川藏铁路拉林段隧道典型岩爆灾害防控方法及应用","doi":"10.3969/j.issn.1001-4632.2020.06.08","source_url":"https://orcid.org/0000-0001-8984-9809","verified_scope":"作者ORCID记录确认题名与DOI；原综述页码与其他引用存在差异，待期刊原件核对","status":"fulltext_needed","needed_fields":["事件或区段边界","措施实施时间","观测指标及时间窗","处置前后效果"]},
+    {"priority":2,"title":"岩爆风险下深埋长大隧洞支护设计与工程实践","doi":"10.13722/j.cnki.jrme.2018.1086","source_url":"https://rockmech.whrsm.ac.cn/CN/abstract/abstract43025.shtml","verified_scope":"期刊官方摘要和元数据可读取；没有成功取得PDF","status":"official_page_found_fulltext_fetch_failed","needed_fields":["支护设计条件","实际支护参数","失效与改善记录","效果证据类型"]},
+    {"priority":3,"title":"卡姆奇克隧道岩爆的力学机制及主动防控技术","source_url":"https://rockmech.whrsm.ac.cn/CN/volumn/volumn_1489.shtml","verified_scope":"期刊目录确认2020年39卷5期961—970页；纠正原综述转述页码，尚无本地全文","status":"official_toc_found_fulltext_needed","needed_fields":["主动防控措施","具体区段条件","效果指标","现场观察依据"]},
+    {"priority":4,"title":"深埋隧洞岩爆主动防控作用机制与效果","doi":"10.16511/j.cnki.qhdxxb.2024.26.030","source_url":"https://jst.tsinghuajournals.com/CN/10.16511/j.cnki.qhdxxb.2024.26.030","fulltext_html_url":"https://jst.tsinghuajournals.com/article/2024/4355/20240708.htm","verified_scope":"官网有HTML全文与PDF线索；本地PDF请求失败，HTML连接DNS解析失败，未计为已下载","status":"official_fulltext_link_found_fetch_failed","evidence_type":"数值模拟研究；即使取得全文也不能当作现场措施效果案例","needed_fields":["计算边界和初始应力","措施参数","模拟效果","与现场观察的区别"]}
+  ]
+}
