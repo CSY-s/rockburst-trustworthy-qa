@@ -1,0 +1,85 @@
+[
+  {
+    "id": "RBSUP20261120-016",
+    "category": "02",
+    "year": 2025,
+    "title": "Mechanisms of Tunnel Rockburst Development Under Complex Geostress Conditions in Plateau Regions",
+    "urls": [
+      "https://mdpi-res.com/d_attachment/applsci/applsci-15-08517/article_deploy/applsci-15-08517.pdf"
+    ],
+    "landing_url": "https://mdpi-res.com/d_attachment/applsci/applsci-15-08517/article_deploy/applsci-15-08517.pdf",
+    "doi": "10.3390/app15158517"
+  },
+  {
+    "id": "RBSUP20261120-017",
+    "category": "03",
+    "year": null,
+    "title": "Rockburst proneness index of surrounding rock considering rock mass quality and excavation disturbance factor",
+    "urls": [
+      "https://jf2.hep.com.cn/f13838b2f1314d7084462e8e196b4afd.pdf"
+    ],
+    "landing_url": "https://jf2.hep.com.cn/f13838b2f1314d7084462e8e196b4afd.pdf",
+    "doi": ""
+  },
+  {
+    "id": "RBSUP20261120-018",
+    "category": "03",
+    "year": 2024,
+    "title": "Comparative analysis and application of rockburst prediction model based on secretary bird optimization algorithm",
+    "urls": [
+      "https://public-pages-files-2025.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1487968/pdf"
+    ],
+    "landing_url": "https://public-pages-files-2025.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1487968/pdf",
+    "doi": "10.3389/feart.2024.1487968"
+  },
+  {
+    "id": "RBSUP20261120-019",
+    "category": "06",
+    "year": 2023,
+    "title": "Study on Catastrophe Information Characteristics of Strain-Structural Plane Slip Rockburst in Deep Tunnels",
+    "urls": [
+      "https://mdpi-res.com/d_attachment/applsci/applsci-13-12396/article_deploy/applsci-13-12396.pdf"
+    ],
+    "landing_url": "https://mdpi-res.com/d_attachment/applsci/applsci-13-12396/article_deploy/applsci-13-12396.pdf",
+    "doi": "10.3390/app132212396"
+  },
+  {
+    "id": "RBSUP20261120-020",
+    "category": "07",
+    "year": 2024,
+    "title": "公路隧道岩爆防控技术规程",
+    "urls": [
+      "https://scjgj.sc.gov.cn/scjgj/bzxx/2025/7/29/432f14689b80443aa4a4829413ba3dbc/files/公路隧道岩爆防控技术规程.pdf"
+    ],
+    "landing_url": "https://scjgj.sc.gov.cn/scjgj/bzxx/2025/7/29/432f14689b80443aa4a4829413ba3dbc/files/公路隧道岩爆防控技术规程.pdf",
+    "doi": "",
+    "standard_id": "DB51/T3231",
+    "min_pages": 10
+  },
+  {
+    "id": "RBSUP20261120-021",
+    "category": "07",
+    "year": 2020,
+    "title": "公路隧道施工技术规范",
+    "urls": [
+      "https://xxgk.mot.gov.cn/jigou/glj/202006/P020240521540719369352.pdf"
+    ],
+    "landing_url": "https://xxgk.mot.gov.cn/jigou/glj/202006/P020240521540719369352.pdf",
+    "doi": "",
+    "standard_id": "JTG/T3660",
+    "min_pages": 10
+  },
+  {
+    "id": "RBSUP20261120-015",
+    "category": "07",
+    "year": 2018,
+    "title": "公路隧道设计规范 第一册 土建工程",
+    "urls": [
+      "https://xxgk.mot.gov.cn/2020/jigou/glj/202006/P020230330562744150601.pdf"
+    ],
+    "landing_url": "https://xxgk.mot.gov.cn/2020/jigou/glj/202006/P020230330562744150601.pdf",
+    "doi": "",
+    "standard_id": "JTG3370.1",
+    "min_pages": 10
+  }
+]

@@ -1,0 +1,185 @@
+{
+  "version": "rockburst-demo-acceptance-v1.1",
+  "date": "2026-11-20",
+  "scope": "单机、少量授权岩爆全文、可追溯知识与问答的小Demo；工程结论以原文及领域复核为准",
+  "baseline": {
+    "expected_preset_documents": 6,
+    "expected_available_documents": 5,
+    "expected_chunks": 358,
+    "expected_available_chunks": 307,
+    "generation_mode": "原文摘录"
+  },
+  "scenarios": [
+    {
+      "id": "A01",
+      "order": 1,
+      "task": "资料入库",
+      "input": "有明确标记的合成TXT及已有PDF",
+      "expected": [
+        "显示解析结果和知识块",
+        "重复文件不重复入库",
+        "不支持格式给出失败提示"
+      ],
+      "current": "implemented",
+      "verification": "python -m demo_flow.verify"
+    },
+    {
+      "id": "A02",
+      "order": 2,
+      "task": "七主题浏览",
+      "input": "七类预置问题",
+      "expected": [
+        "前六类返回实际正文来源",
+        "规范类无正式全文时报告缺口",
+        "RB1701待复核不进入回答"
+      ],
+      "current": "implemented",
+      "verification": "python -m demo_flow.verify"
+    },
+    {
+      "id": "A03",
+      "order": 3,
+      "task": "案例条件匹配",
+      "input": "工程最大埋深2000m、钻爆法、花岗岩",
+      "expected": [
+        "显示两条工程背景",
+        "埋深和施工方法可比较",
+        "岩性未知降低覆盖率",
+        "不把分数当措施有效率"
+      ],
+      "current": "prototype",
+      "verification": "python -m demo_flow.evaluate_conditions"
+    },
+    {
+      "id": "A04",
+      "order": 4,
+      "task": "条件知识与审核",
+      "input": "文献所述两座隧道记录区段采用钻爆法",
+      "expected": [
+        "保留工程及区段范围",
+        "原文可定位",
+        "支持保留、驳回、恢复待审核",
+        "证据变化使旧审核失效"
+      ],
+      "current": "prototype_one_rule",
+      "verification": "python -m demo_flow.evaluate_conditions"
+    },
+    {
+      "id": "A05",
+      "order": 5,
+      "task": "全文检索与引用",
+      "input": "岩爆的定义和主要表现是什么？",
+      "expected": [
+        "定义正文优先",
+        "引用是连续原文",
+        "可打开PDF物理页",
+        "记录证据哈希"
+      ],
+      "current": "implemented",
+      "verification": "python -m demo_flow.verify"
+    },
+    {
+      "id": "A06",
+      "order": 6,
+      "task": "生成式RAG",
+      "input": "多个来源共同支持的问题",
+      "expected": [
+        "实际调用配置的生成模型",
+        "每个结论关联引用",
+        "说明条件和限制",
+        "模型失败明确降级"
+      ],
+      "current": "implemented_two_live_smoke_requests_verified",
+      "verification": "python -m demo_flow.verify_cloud；两题联通检查，非语义金标准"
+    },
+    {
+      "id": "A07",
+      "order": 7,
+      "task": "证据不足与追问",
+      "input": "无关问题、当前工程处置问题",
+      "expected": [
+        "无证据不编造",
+        "缺少条件时追问",
+        "已填条件不重复要求"
+      ],
+      "current": "rule_prototype",
+      "verification": "python -m demo_flow.evaluate_conditions"
+    },
+    {
+      "id": "A08",
+      "order": 8,
+      "task": "条件差异与冲突",
+      "input": "条件不同的结论及条件可比的矛盾结论",
+      "expected": [
+        "条件不同不直接判矛盾",
+        "潜在矛盾分别展示来源",
+        "信息不足保持未决"
+      ],
+      "current": "pending",
+      "verification": "需标注真实冲突样例"
+    },
+    {
+      "id": "A09",
+      "order": 9,
+      "task": "反馈与导出",
+      "input": "对已保存问答填写核对意见",
+      "expected": [
+        "追加保存意见",
+        "保留原问答及证据",
+        "CSV可读且转义公式"
+      ],
+      "current": "implemented",
+      "verification": "python -m demo_flow.verify"
+    },
+    {
+      "id": "A10",
+      "order": 10,
+      "task": "修正更新与重新评测",
+      "input": "一条经人工确认的知识错误",
+      "expected": [
+        "修正生成新版本",
+        "同步检索与图谱",
+        "历史回答可追溯",
+        "相关测试重新执行"
+      ],
+      "current": "pending",
+      "verification": "需完成版本更新闭环"
+    },
+    {
+      "id": "A11",
+      "order": 11,
+      "task": "资料范围隔离",
+      "input": "公共资料和个人或项目资料",
+      "expected": [
+        "范围选择与后端权限一致",
+        "检索、原件、图谱均不越权"
+      ],
+      "current": "pending_in_demo",
+      "verification": "小Demo当前仅限本机，权限功能待补"
+    },
+    {
+      "id": "A12",
+      "order": 12,
+      "task": "评测与汇报",
+      "input": "开发集及后续独立保留测试集",
+      "expected": [
+        "逐题记录证据及行为",
+        "区分功能检查与语义准确率",
+        "固定模型、数据和版本",
+        "保留原方法对照"
+      ],
+      "current": "development_checks_only",
+      "verification": "条件开发集已建，专家保留集待建"
+    }
+  ],
+  "next_order": [
+    "检查全文质量并保留疑点",
+    "补齐有措施与效果的事件案例全文",
+    "统一台账及版本",
+    "人工案例与参考事实标注",
+    "扩展抽取和条件检索",
+    "接入生成式RAG",
+    "完成反馈更新和权限",
+    "独立评测与对比实验"
+  ]
+}
